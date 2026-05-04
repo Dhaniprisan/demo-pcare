@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrimaCare - RME &amp; Suplai Vaksin untuk Klinik Indonesia</title>
+  <meta name="description" content="Solusi lengkap untuk klinik: RME sistem sesuai Kemenkes + Suplai vaksin resmi dengan cold chain terjaga. Gratis 3 bulan pertama.">
+  <meta name="keywords" content="PrimaCare, rekam medis elektronik, RME, suplai vaksin, manajemen klinik, klinik Indonesia, SatuSehat, Kemenkes">
+  <meta name="author" content="PrimaCare">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="PrimaCare - RME &amp; Suplai Vaksin untuk Klinik">
+  <meta property="og:description" content="Manajemen klinik digital + pengadaan vaksin resmi dalam satu platform terpercaya">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.primacare.ai/">
+  <meta property="og:site_name" content="PrimaCare">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PrimaCare - RME &amp; Suplai Vaksin untuk Klinik Indonesia">
+  <meta name="twitter:description" content="Solusi lengkap untuk klinik: RME sistem sesuai Kemenkes + Suplai vaksin resmi dengan cold chain terjaga.">
+  <link rel="canonical" href="https://www.primacare.ai/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&family=Noto+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "PrimaCare",
+        "url": "https://www.primacare.ai",
+        "logo": "https://www.primacare.ai/logo.png",
+        "description": "Aplikasi manajemen klinik dan suplai vaksin untuk fasilitas kesehatan Indonesia",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+62-851-2440-2922",
+          "contactType": "Customer Service",
+          "email": "hello@primacare.ai",
+          "availableLanguage": ["Indonesian", "English"]
+        },
+        "sameAs": [
+          "https://www.instagram.com/primacare.ai",
+          "https://www.linkedin.com/company/primacare"
+        ]
+      },
+      {
+        "@type": "Product",
+        "name": "PrimaCare RME",
+        "description": "Rekam Medis Elektronik sesuai peraturan Kemenkes dengan koneksi SatuSehat",
+        "brand": { "@type": "Brand", "name": "PrimaCare" },
+        "category": "Healthcare Software",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "IDR",
+          "description": "Gratis 3 bulan pertama",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "PrimaCare Supply Vaksin",
+        "description": "Suplai vaksin resmi dari distributor berlisensi dengan cold chain terjaga",
+        "brand": { "@type": "Brand", "name": "PrimaCare" },
+        "category": "Medical Supplies",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "IDR",
+          "availability": "https://schema.org/InStock",
+          "areaServed": "Jabodetabek dan kota besar Indonesia"
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --color-primary: #0891B2;
+      --color-primary-dark: #0E7490;
+      --color-on-primary: #FFFFFF;
+      --color-secondary: #22D3EE;
+      --color-accent: #16A34A;
+      --color-accent-dark: #15803D;
+      --color-background: #F0FDFA;
+      --color-foreground: #134E4A;
+      --color-muted: #E8F1F6;
+      --color-border: #CCFBF1;
+      --color-destructive: #DC2626;
+      --color-ring: #0891B2;
+      --color-card: #FFFFFF;
+      --color-card-alt: #F8FAFC;
+      --color-text-secondary: #475569;
+      --color-text-muted: #64748B;
+      --color-vaksin-primary: #16A34A;
+      --color-vaksin-light: #DCFCE7;
+      --color-rme-primary: #0891B2;
+      --color-rme-light: #CFFAFE;
+      --font-heading: 'Figtree', system-ui, -apple-system, sans-serif;
+      --font-body: 'Noto Sans', system-ui, -apple-system, sans-serif;
+      --shadow-sm: 0 1px 2px 0 rgba(0,0,0,0.05);
+      --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+      --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
+      --shadow-xl: 0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 24px;
+      --transition-fast: 150ms ease;
+      --transition-base: 250ms ease;
+      --transition-slow: 350ms ease;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+    body { font-family: var(--font-body); font-size: 16px; line-height: 1.7; color: var(--color-foreground); background: var(--color-background); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; color: var(--color-foreground); }
+    h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 800; }
+    h2 { font-size: clamp(1.5rem, 3.5vw, 2.5rem); }
+    h3 { font-size: clamp(1.125rem, 2vw, 1.5rem); }
+    p { color: var(--color-text-secondary); }
+    a { color: var(--color-primary); text-decoration: none; transition: color var(--transition-fast); }
+    a:hover, a:focus { color: var(--color-primary-dark); text-decoration: underline; }
+    a:focus-visible { outline: 3px solid var(--color-ring); outline-offset: 2px; border-radius: 2px; }
+    img { max-width: 100%; height: auto; display: block; }
+    button { font-family: var(--font-body); cursor: pointer; border: none; background: none; }
+    ul, ol { list-style: none; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    .skip-link { position: absolute; top: -40px; left: 0; background: var(--color-primary); color: var(--color-on-primary); padding: 8px 16px; z-index: 10000; transition: top var(--transition-fast); }
+    .skip-link:focus { top: 0; }
+    .container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    @media (min-width: 768px) { .container { padding: 0 32px; } }
+    @media (min-width: 1024px) { .container { padding: 0 48px; } }
+    .section { padding: 80px 0; }
+    @media (min-width: 768px) { .section { padding: 100px 0; } }
+    @media (min-width: 1024px) { .section { padding: 120px 0; } }
+    .section-header { text-align: center; max-width: 768px; margin: 0 auto 56px; }
+    .section-header h2 { margin-bottom: 16px; color: var(--color-foreground); }
+    .section-header p { font-size: 1.125rem; color: var(--color-text-secondary); }
+    .badge { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px; font-size: 0.875rem; font-weight: 600; }
+    .badge--primary { background: var(--color-rme-light); color: var(--color-rme-primary); }
+    .badge--accent { background: var(--color-vaksin-light); color: var(--color-vaksin-primary); }
+    .badge--white { background: rgba(255,255,255,0.2); color: var(--color-on-primary); backdrop-filter: blur(8px); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 28px; border-radius: var(--radius-md); font-size: 1rem; font-weight: 600; text-decoration: none; transition: all var(--transition-base); min-height: 48px; min-width: 48px; }
+    .btn:focus-visible { outline: 3px solid var(--color-ring); outline-offset: 3px; }
+    .btn--primary { background: var(--color-primary); color: var(--color-on-primary); box-shadow: var(--shadow-md); }
+    .btn--primary:hover { background: var(--color-primary-dark); transform: translateY(-2px); box-shadow: var(--shadow-lg); text-decoration: none; color: var(--color-on-primary); }
+    .btn--accent { background: var(--color-accent); color: var(--color-on-primary); box-shadow: var(--shadow-md); }
+    .btn--accent:hover { background: var(--color-accent-dark); transform: translateY(-2px); box-shadow: var(--shadow-lg); text-decoration: none; color: var(--color-on-primary); }
+    .btn--outline { background: transparent; color: var(--color-primary); border: 2px solid var(--color-primary); }
+    .btn--outline:hover { background: var(--color-primary); color: var(--color-on-primary); transform: translateY(-2px); text-decoration: none; }
+    .btn--outline-white { background: transparent; color: var(--color-on-primary); border: 2px solid rgba(255,255,255,0.5); }
+    .btn--outline-white:hover { background: rgba(255,255,255,0.15); border-color: var(--color-on-primary); transform: translateY(-2px); text-decoration: none; color: var(--color-on-primary); }
+    .btn--large { padding: 16px 32px; font-size: 1.125rem; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 16px; }
+    .icon { width: 24px; height: 24px; flex-shrink: 0; }
+    .icon--sm { width: 20px; height: 20px; }
+    .icon--lg { width: 32px; height: 32px; }
+    .icon--xl { width: 48px; height: 48px; }
+
+    /* Header */
+    .header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(240,253,250,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--color-border); transition: box-shadow var(--transition-base); }
+    .header--scrolled { box-shadow: var(--shadow-md); }
+    .header__inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .header__logo { display: flex; align-items: center; gap: 10px; font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--color-foreground); text-decoration: none; }
+    .header__logo:hover { text-decoration: none; color: var(--color-foreground); }
+    .header__logo-icon { width: 36px; height: 36px; background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; }
+    .header__nav { display: none; }
+    .header__nav-list { display: flex; align-items: center; gap: 32px; }
+    .header__nav-link { font-size: 0.9375rem; font-weight: 500; color: var(--color-foreground); padding: 8px 0; position: relative; }
+    .header__nav-link::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: var(--color-primary); transition: width var(--transition-base); }
+    .header__nav-link:hover::after, .header__nav-link:focus::after { width: 100%; }
+    .header__nav-link:hover { text-decoration: none; color: var(--color-primary); }
+    .header__actions { display: none; align-items: center; gap: 16px; }
+    .header__menu-btn { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: var(--radius-sm); color: var(--color-foreground); }
+    .header__menu-btn:hover { background: var(--color-muted); }
+    .header__menu-btn:focus-visible { outline: 3px solid var(--color-ring); outline-offset: 2px; }
+    @media (min-width: 1024px) { .header__nav { display: flex; } .header__actions { display: flex; } .header__menu-btn { display: none; } }
+    .mobile-menu { position: fixed; inset: 0; z-index: 999; background: rgba(0,0,0,0.5); opacity: 0; visibility: hidden; transition: all var(--transition-base); }
+    .mobile-menu--open { opacity: 1; visibility: visible; }
+    .mobile-menu__panel { position: absolute; top: 0; right: 0; width: min(320px, 85vw); height: 100%; background: var(--color-card); padding: 24px; transform: translateX(100%); transition: transform var(--transition-base); }
+    .mobile-menu--open .mobile-menu__panel { transform: translateX(0); }
+    .mobile-menu__close { position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: var(--radius-sm); color: var(--color-foreground); }
+    .mobile-menu__close:hover { background: var(--color-muted); }
+    .mobile-menu__list { margin-top: 56px; display: flex; flex-direction: column; gap: 8px; }
+    .mobile-menu__link { display: block; padding: 12px 16px; border-radius: var(--radius-sm); font-size: 1rem; font-weight: 500; color: var(--color-foreground); }
+    .mobile-menu__link:hover { background: var(--color-muted); text-decoration: none; }
+    .mobile-menu__actions { margin-top: 24px; display: flex; flex-direction: column; gap: 12px; }
+
+    /* Hero */
+    .hero { position: relative; padding: 140px 0 100px; background: linear-gradient(165deg, var(--color-background) 0%, #E0F7FA 40%, #B2EBF2 100%); overflow: hidden; }
+    .hero__bg { position: absolute; inset: 0; pointer-events: none; }
+    .hero__bg-circle { position: absolute; border-radius: 50%; opacity: 0.15; }
+    .hero__bg-circle--1 { width: 600px; height: 600px; background: var(--color-primary); top: -200px; right: -150px; }
+    .hero__bg-circle--2 { width: 400px; height: 400px; background: var(--color-accent); bottom: -100px; left: -100px; opacity: 0.1; }
+    .hero__bg-circle--3 { width: 200px; height: 200px; background: var(--color-secondary); top: 50%; left: 30%; opacity: 0.08; }
+    .hero__inner { position: relative; z-index: 1; }
+    .hero__grid { display: grid; gap: 48px; align-items: center; }
+    @media (min-width: 1024px) { .hero__grid { grid-template-columns: 1fr 1fr; gap: 64px; } }
+    .hero__badge { margin-bottom: 24px; }
+    .hero__title { margin-bottom: 20px; color: var(--color-foreground); }
+    .hero__title span { color: var(--color-primary); }
+    .hero__desc { font-size: 1.125rem; color: var(--color-text-secondary); margin-bottom: 32px; max-width: 540px; }
+    .hero__cta { margin-bottom: 40px; }
+    .hero__stats { display: flex; flex-wrap: wrap; gap: 32px; }
+    .hero__stat { display: flex; flex-direction: column; }
+    .hero__stat-number { font-family: var(--font-heading); font-size: 1.75rem; font-weight: 800; color: var(--color-primary); }
+    .hero__stat-label { font-size: 0.875rem; color: var(--color-text-muted); }
+    .hero__visual { display: flex; justify-content: center; }
+    .hero__cards { display: grid; grid-template-columns: 1fr; gap: 20px; width: 100%; max-width: 480px; }
+    @media (min-width: 640px) { .hero__cards { grid-template-columns: 1fr 1fr; } }
+    .hero__card { background: var(--color-card); border-radius: var(--radius-lg); padding: 28px; box-shadow: var(--shadow-lg); border: 1px solid var(--color-border); transition: all var(--transition-base); }
+    .hero__card:hover { transform: translateY(-6px); box-shadow: var(--shadow-xl); }
+    .hero__card-icon { width: 56px; height: 56px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+    .hero__card-icon--rme { background: var(--color-rme-light); color: var(--color-rme-primary); }
+    .hero__card-icon--vaksin { background: var(--color-vaksin-light); color: var(--color-vaksin-primary); }
+    .hero__card-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 8px; }
+    .hero__card-desc { font-size: 0.9375rem; color: var(--color-text-secondary); margin-bottom: 16px; }
+    .hero__card-link { display: inline-flex; align-items: center; gap: 6px; font-size: 0.9375rem; font-weight: 600; }
+    .hero__card-link--rme { color: var(--color-rme-primary); }
+    .hero__card-link--vaksin { color: var(--color-vaksin-primary); }
+
+    /* Products */
+    .products { background: var(--color-card); }
+    .product-section { padding: 80px 0; }
+    .product-section:first-child { padding-top: 0; }
+    .product-section:last-child { padding-bottom: 0; }
+    .product-section + .product-section { border-top: 1px solid var(--color-border); padding-top: 80px; }
+    .product__grid { display: grid; gap: 48px; align-items: center; }
+    @media (min-width: 1024px) { .product__grid { grid-template-columns: 1fr 1fr; gap: 64px; } .product__grid--reverse .product__content { order: 2; } .product__grid--reverse .product__visual { order: 1; } }
+    .product__badge { margin-bottom: 16px; }
+    .product__title { margin-bottom: 16px; }
+    .product__desc { font-size: 1.0625rem; color: var(--color-text-secondary); margin-bottom: 32px; }
+    .product__features { display: grid; gap: 16px; }
+    .product__feature { display: flex; gap: 16px; align-items: flex-start; }
+    .product__feature-icon { width: 40px; height: 40px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .product__feature-icon--rme { background: var(--color-rme-light); color: var(--color-rme-primary); }
+    .product__feature-icon--vaksin { background: var(--color-vaksin-light); color: var(--color-vaksin-primary); }
+    .product__feature-text h4 { font-size: 1rem; font-weight: 600; margin-bottom: 4px; color: var(--color-foreground); }
+    .product__feature-text p { font-size: 0.9375rem; color: var(--color-text-secondary); line-height: 1.5; }
+    .product__cta { margin-top: 32px; }
+    .product__visual { display: flex; justify-content: center; }
+    .product__visual-card { width: 100%; max-width: 520px; background: var(--color-card-alt); border-radius: var(--radius-xl); padding: 40px; border: 1px solid var(--color-border); }
+    .product__visual-card--rme { background: linear-gradient(135deg, var(--color-card-alt) 0%, var(--color-rme-light) 100%); }
+    .product__visual-card--vaksin { background: linear-gradient(135deg, var(--color-card-alt) 0%, var(--color-vaksin-light) 100%); }
+    .product__visual-header { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+    .product__visual-icon { width: 48px; height: 48px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; }
+    .product__visual-icon--rme { background: var(--color-rme-primary); color: var(--color-on-primary); }
+    .product__visual-icon--vaksin { background: var(--color-vaksin-primary); color: var(--color-on-primary); }
+    .product__visual-title { font-size: 1.25rem; font-weight: 700; }
+    .product__visual-list { display: flex; flex-direction: column; gap: 12px; }
+    .product__visual-item { display: flex; align-items: center; gap: 12px; padding: 12px 16px; background: rgba(255,255,255,0.7); border-radius: var(--radius-sm); font-size: 0.9375rem; font-weight: 500; }
+    .product__visual-item svg { flex-shrink: 0; }
+    .product__target { margin-top: 32px; padding: 20px 24px; background: var(--color-card); border-radius: var(--radius-md); border: 1px solid var(--color-border); }
+    .product__target-title { font-size: 0.875rem; font-weight: 600; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 12px; }
+    .product__target-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .product__target-tag { padding: 6px 14px; background: var(--color-muted); border-radius: 9999px; font-size: 0.875rem; font-weight: 500; color: var(--color-text-secondary); }
+
+    /* Ecosystem */
+    .ecosystem { background: linear-gradient(135deg, var(--color-primary) 0%, #0E7490 100%); color: var(--color-on-primary); position: relative; overflow: hidden; }
+    .ecosystem__bg { position: absolute; inset: 0; pointer-events: none; }
+    .ecosystem__bg-circle { position: absolute; border-radius: 50%; background: rgba(255,255,255,0.06); }
+    .ecosystem__bg-circle--1 { width: 500px; height: 500px; top: -150px; right: -100px; }
+    .ecosystem__bg-circle--2 { width: 300px; height: 300px; bottom: -80px; left: -80px; }
+    .ecosystem__inner { position: relative; z-index: 1; }
+    .ecosystem__header { text-align: center; max-width: 640px; margin: 0 auto 56px; }
+    .ecosystem__header h2 { color: var(--color-on-primary); margin-bottom: 16px; }
+    .ecosystem__header p { color: rgba(255,255,255,0.85); font-size: 1.125rem; }
+    .ecosystem__stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 56px; }
+    @media (min-width: 768px) { .ecosystem__stats { grid-template-columns: repeat(4, 1fr); } }
+    .ecosystem__stat { text-align: center; padding: 24px; background: rgba(255,255,255,0.1); border-radius: var(--radius-lg); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.15); }
+    .ecosystem__stat-number { font-family: var(--font-heading); font-size: 2.5rem; font-weight: 800; color: var(--color-on-primary); margin-bottom: 4px; }
+    .ecosystem__stat-label { font-size: 0.9375rem; color: rgba(255,255,255,0.8); }
+    .ecosystem__brands { text-align: center; }
+    .ecosystem__brands-title { font-size: 0.875rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: rgba(255,255,255,0.7); margin-bottom: 24px; }
+    .ecosystem__brands-grid { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 32px; }
+    .ecosystem__brand { display: flex; align-items: center; gap: 8px; padding: 12px 24px; background: rgba(255,255,255,0.1); border-radius: var(--radius-md); border: 1px solid rgba(255,255,255,0.15); font-weight: 600; color: var(--color-on-primary); }
+
+    /* Testimonials */
+    .testimonials { background: var(--color-background); }
+    .testimonials__grid { display: grid; gap: 24px; grid-template-columns: 1fr; }
+    @media (min-width: 640px) { .testimonials__grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .testimonials__grid { grid-template-columns: repeat(3, 1fr); } }
+    .testimonial { background: var(--color-card); border-radius: var(--radius-lg); padding: 28px; border: 1px solid var(--color-border); box-shadow: var(--shadow-sm); transition: all var(--transition-base); }
+    .testimonial:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .testimonial__quote { font-size: 0.9375rem; color: var(--color-text-secondary); line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+    .testimonial__quote::before { content: '"'; color: var(--color-primary); font-size: 1.5rem; font-weight: 700; margin-right: 4px; }
+    .testimonial__author { display: flex; align-items: center; gap: 14px; }
+    .testimonial__avatar { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); display: flex; align-items: center; justify-content: center; color: var(--color-on-primary); font-family: var(--font-heading); font-weight: 700; font-size: 1rem; flex-shrink: 0; }
+    .testimonial__name { font-weight: 600; font-size: 0.9375rem; color: var(--color-foreground); }
+    .testimonial__role { font-size: 0.8125rem; color: var(--color-text-muted); }
+
+    /* FAQ */
+    .faq { background: var(--color-card); }
+    .faq__list { max-width: 768px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+    .faq__item { border: 1px solid var(--color-border); border-radius: var(--radius-md); overflow: hidden; background: var(--color-card); }
+    .faq__question { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 20px 24px; text-align: left; font-size: 1rem; font-weight: 600; color: var(--color-foreground); transition: background var(--transition-fast); }
+    .faq__question:hover { background: var(--color-muted); }
+    .faq__question:focus-visible { outline: none; background: var(--color-muted); box-shadow: inset 0 0 0 3px var(--color-ring); }
+    .faq__question-icon { width: 24px; height: 24px; color: var(--color-primary); transition: transform var(--transition-base); flex-shrink: 0; }
+    .faq__item--open .faq__question-icon { transform: rotate(180deg); }
+    .faq__answer { max-height: 0; overflow: hidden; transition: max-height var(--transition-slow), padding var(--transition-slow); }
+    .faq__item--open .faq__answer { max-height: 500px; padding: 0 24px 20px; }
+    .faq__answer p { font-size: 0.9375rem; color: var(--color-text-secondary); line-height: 1.7; }
+
+    /* CTA Section */
+    .cta-section { background: linear-gradient(135deg, var(--color-foreground) 0%, #0F3D3E 100%); color: var(--color-on-primary); position: relative; overflow: hidden; }
+    .cta-section__bg { position: absolute; inset: 0; pointer-events: none; }
+    .cta-section__bg-circle { position: absolute; border-radius: 50%; background: rgba(255,255,255,0.04); }
+    .cta-section__bg-circle--1 { width: 400px; height: 400px; top: -100px; left: -100px; }
+    .cta-section__bg-circle--2 { width: 300px; height: 300px; bottom: -80px; right: -60px; }
+    .cta-section__inner { position: relative; z-index: 1; text-align: center; }
+    .cta-section__title { color: var(--color-on-primary); margin-bottom: 16px; }
+    .cta-section__desc { color: rgba(255,255,255,0.8); font-size: 1.125rem; max-width: 560px; margin: 0 auto 40px; }
+    .cta-section__buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 40px; }
+    .cta-section__contact { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
+    .cta-section__contact-item { display: flex; align-items: center; gap: 8px; color: rgba(255,255,255,0.8); font-size: 0.9375rem; }
+    .cta-section__contact-item a { color: var(--color-on-primary); font-weight: 500; }
+    .cta-section__contact-item a:hover { text-decoration: underline; }
+
+    /* Footer */
+    .footer { background: var(--color-foreground); color: rgba(255,255,255,0.7); padding: 64px 0 32px; }
+    .footer__grid { display: grid; gap: 48px; grid-template-columns: 1fr; }
+    @media (min-width: 768px) { .footer__grid { grid-template-columns: 2fr 1fr 1fr 1fr; } }
+    .footer__brand { max-width: 320px; }
+    .footer__logo { display: flex; align-items: center; gap: 10px; font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--color-on-primary); margin-bottom: 16px; }
+    .footer__logo-icon { width: 36px; height: 36px; background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; }
+    .footer__desc { font-size: 0.9375rem; line-height: 1.7; margin-bottom: 24px; }
+    .footer__socials { display: flex; gap: 12px; }
+    .footer__social { width: 40px; height: 40px; border-radius: var(--radius-sm); background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; color: var(--color-on-primary); transition: all var(--transition-fast); }
+    .footer__social:hover { background: var(--color-primary); transform: translateY(-2px); }
+    .footer__social:focus-visible { outline: 3px solid var(--color-ring); outline-offset: 2px; }
+    .footer__heading { font-family: var(--font-heading); font-size: 1rem; font-weight: 700; color: var(--color-on-primary); margin-bottom: 20px; }
+    .footer__list { display: flex; flex-direction: column; gap: 12px; }
+    .footer__link { font-size: 0.9375rem; color: rgba(255,255,255,0.7); transition: color var(--transition-fast); }
+    .footer__link:hover { color: var(--color-on-primary); text-decoration: none; }
+    .footer__link:focus-visible { outline: 2px solid var(--color-ring); outline-offset: 2px; border-radius: 2px; }
+    .footer__bottom { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; flex-direction: column; gap: 16px; align-items: center; text-align: center; }
+    @media (min-width: 768px) { .footer__bottom { flex-direction: row; justify-content: space-between; } }
+    .footer__copyright { font-size: 0.875rem; color: rgba(255,255,255,0.5); }
+    .footer__partners { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: center; }
+    .footer__partner { display: flex; align-items: center; gap: 6px; padding: 6px 12px; background: rgba(255,255,255,0.08); border-radius: var(--radius-sm); font-size: 0.8125rem; font-weight: 500; color: rgba(255,255,255,0.7); }
+
+    /* Scroll Reveal */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal--visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+    /* Utilities */
+    .text-center { text-align: center; }
+    .mt-8 { margin-top: 32px; }
+    .mb-4 { margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- Header -->
+  <header class="header" id="header" role="banner">
+    <div class="container">
+      <div class="header__inner">
+        <a href="/" class="header__logo" aria-label="PrimaCare - Beranda">
+          <span class="header__logo-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </span>
+          PrimaCare
+        </a>
+        <nav class="header__nav" role="navigation" aria-label="Navigasi utama">
+          <ul class="header__nav-list">
+            <li><a href="#tentang" class="header__nav-link">Tentang</a></li>
+            <li><a href="#produk" class="header__nav-link">Produk</a></li>
+            <li><a href="#ulasan" class="header__nav-link">Ulasan</a></li>
+            <li><a href="#faq" class="header__nav-link">FAQ</a></li>
+            <li><a href="#kontak" class="header__nav-link">Kontak</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <a href="#demo-rme" class="btn btn--primary">Ajukan Demo</a>
+        </div>
+        <button class="header__menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menu navigasi">
+    <div class="mobile-menu__panel">
+      <button class="mobile-menu__close" id="menuClose" aria-label="Tutup menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <nav aria-label="Navigasi mobile">
+        <ul class="mobile-menu__list">
+          <li><a href="#tentang" class="mobile-menu__link">Tentang</a></li>
+          <li><a href="#produk" class="mobile-menu__link">Produk</a></li>
+          <li><a href="#ulasan" class="mobile-menu__link">Ulasan</a></li>
+          <li><a href="#faq" class="mobile-menu__link">FAQ</a></li>
+          <li><a href="#kontak" class="mobile-menu__link">Kontak</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu__actions">
+        <a href="#demo-rme" class="btn btn--primary" style="width:100%">Ajukan Demo RME</a>
+        <a href="#pesan-vaksin" class="btn btn--accent" style="width:100%">Pesan Vaksin</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="tentang" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__bg-circle hero__bg-circle--1"></div>
+        <div class="hero__bg-circle hero__bg-circle--2"></div>
+        <div class="hero__bg-circle hero__bg-circle--3"></div>
+      </div>
+      <div class="container">
+        <div class="hero__inner">
+          <div class="hero__grid">
+            <div class="hero__content reveal">
+              <div class="hero__badge">
+                <span class="badge badge--primary">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                  Mitra Resmi Kemenkes &amp; SatuSehat
+                </span>
+              </div>
+              <h1 id="hero-title" class="hero__title">Solusi Lengkap untuk <span>Klinik Modern</span>: RME &amp; Suplai Vaksin</h1>
+              <p class="hero__desc">Platform terpadu untuk manajemen klinik digital dan pengadaan vaksin resmi. Tingkatkan efisiensi operasional dan layanan kesehatan Anda dalam satu ekosistem terpercaya.</p>
+              <div class="hero__cta btn-group">
+                <a href="#demo-rme" class="btn btn--primary btn--large">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Ajukan Demo RME
+                </a>
+                <a href="#pesan-vaksin" class="btn btn--accent btn--large">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  Pesan Vaksin
+                </a>
+              </div>
+              <div class="hero__stats">
+                <div class="hero__stat">
+                  <span class="hero__stat-number">1.5M+</span>
+                  <span class="hero__stat-label">Pengguna PrimaKu</span>
+                </div>
+                <div class="hero__stat">
+                  <span class="hero__stat-number">300+</span>
+                  <span class="hero__stat-label">Mitra Faskes</span>
+                </div>
+                <div class="hero__stat">
+                  <span class="hero__stat-number">3 Bulan</span>
+                  <span class="hero__stat-label">Gratis Pemakaian</span>
+                </div>
+              </div>
+            </div>
+            <div class="hero__visual reveal">
+              <div class="hero__cards">
+                <div class="hero__card">
+                  <div class="hero__card-icon hero__card-icon--rme">
+                    <svg class="icon icon--xl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                  </div>
+                  <h3 class="hero__card-title">PrimaCare RME</h3>
+                  <p class="hero__card-desc">Rekam Medis Elektronik sesuai Kemenkes dengan koneksi SatuSehat.</p>
+                  <a href="#produk-rme" class="hero__card-link hero__card-link--rme">
+                    Pelajari
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                  </a>
+                </div>
+                <div class="hero__card">
+                  <div class="hero__card-icon hero__card-icon--vaksin">
+                    <svg class="icon icon--xl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                  </div>
+                  <h3 class="hero__card-title">Supply Vaksin</h3>
+                  <p class="hero__card-desc">Suplai vaksin resmi dengan cold chain terjaga untuk klinik Anda.</p>
+                  <a href="#produk-vaksin" class="hero__card-link hero__card-link--vaksin">
+                    Pelajari
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products section" id="produk" aria-labelledby="produk-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="produk-title">Dua Solusi Utama untuk Klinik Anda</h2>
+          <p>Pilih solusi yang sesuai dengan kebutuhan fasilitas kesehatan Anda, atau gunakan keduanya untuk efisiensi maksimal.</p>
+        </div>
+
+        <!-- Product 1: RME -->
+        <article class="product-section" id="produk-rme" aria-labelledby="rme-title">
+          <div class="product__grid">
+            <div class="product__content reveal">
+              <div class="product__badge">
+                <span class="badge badge--primary">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                  Rekam Medis Elektronik
+                </span>
+              </div>
+              <h2 id="rme-title" class="product__title">PrimaCare RME - Kelola Klinik dengan Mudah</h2>
+              <p class="product__desc">Aplikasi manajemen klinik berbasis web yang sesuai peraturan Kemenkes dan terkoneksi langsung dengan SatuSehat. Bebas biaya pemeliharaan, auto-update, dan mudah diakses oleh seluruh tim klinik.</p>
+              <div class="product__features">
+                <div class="product__feature">
+                  <div class="product__feature-icon product__feature-icon--rme">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                  </div>
+                  <div class="product__feature-text">
+                    <h4>Sesuai Peraturan Kemenkes</h4>
+                    <p>Terkoneksi dengan SatuSehat untuk pelaporan data kesehatan nasional.</p>
+                  </div>
+                </div>
+                <div class="product__feature">
+                  <div class="product__feature-icon product__feature-icon--rme">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                  </div>
+                  <div class="product__feature-text">
+                    <h4>Berbasis Web, Auto-Update</h4>
+                    <p>Bebas biaya pemeliharaan, selalu menggunakan versi terbaru tanpa instalasi.</p>
+                  </div>
+                </div>
+                <div class="product__feature">
+                  <div class="product__feature-icon product__feature-icon--rme">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </div>
+                  <div class="product__feature-text">
+                    <h4>Mudah Diakses Tim Klinik</h4>
+                    <p>Dokter, Front-Office Admin, dan Manajemen dapat akses sesuai peran masing-masing.</p>
+                  </div>
+                </div>
+                <div class="product__feature">
+                  <div class="product__feature-icon product__feature-icon--rme">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                  </div>
+                  <div class="product__feature-text">
+                    <h4>Training &amp; Migrasi Data</h4>
+                    <p>Dukungan pelaksanaan training hingga migrasi data pasien dari sistem lama.</p>
+                  </div>
+                </div>
+                <div class="product__feature">
+                  <div class="product__feature-icon product__feature-icon--rme">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  </div>
+                  <div class="product__feature-text">
+                    <h4>Data Klinik Lengkap</h4>
+                    <p>Kelola identitas klinik, karyawan, fasilitas, produk, layanan, dan aset dalam satu tempat.</p>
+                  </div>
+                </div>
+                <div class="product__feature">
+                  <div class="product__feature-icon product__feature-icon--rme">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  </div>
+                  <div class="product__feature-text">
+                    <h4>Terintegrasi PrimaKu</h4>
+                    <p>Jangkau 1.5 juta+ pengguna aplikasi tumbuh kembang anak terbesar di Indonesia.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="product__cta">
+                <a href="#demo-rme" class="btn btn--primary btn--large">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Ajukan Demo Gratis
+                </a>
+                <span class="badge badge--primary" style="margin-left:12px;vertical-align:middle">Gratis 3 bulan pertama</span>
+              </div>
+              <div class="product__target">
+                <div class="product__target-title">Cocok untuk</div>
+                <div class="product__target-tags">
+                  <span class="product__target-tag">Praktik Dokter Mandiri</span>
+                  <span class="product__target-tag">Praktik Bidan Mandiri</span>
+                  <span class="product__target-tag">Klinik Pratama</span>
+                  <span class="product__target-tag">Klinik Utama</span>
+                </div>
+              </div>
+            </div>
+            <div class="product__visual reveal">
+              <div class="product__visual-card product__visual-card--rme">
+                <div class="product__visual-header">
+                  <div class="product__visual-icon product__visual-icon--rme">
+                    <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                  </div>
+                  <span class="product__visual-title">Fitur Lengkap RME</span>
+                </div>
+                <div class="product__visual-list">
+                  <div class="product__visual-item">
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    Data Klinik
+                  </div>
+                  <div class="product__visual-item">
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    Administrasi
+                  </div>
+                  <div class="product__visual-item">
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    Pelayanan Pasien
+                  </div>
+                  <div class="product__visual-item">
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    Integrasi SatuSehat
+                  </div>
+                  <div class="product__visual-item">
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    Operasional Harian
+                  </div>
+                  <div class="product__visual-item">
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    Laporan &amp; Analytics
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2: Supply Vaksin -->
+        <article class="product-section" id="produk-vaksin" aria-labelledby="vaksin-title">
+          <div class="product__grid product__grid--reverse">
+            <div class="product__content reveal">
+              <div class="product__badge">
+                <span class="badge badge--accent">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                  Suplai Vaksin Resmi
+                </span>
+              </div>
+              <h2 id="vaksin-title" class="product__title">Supply Vaksin - Pengadaan Aman &amp; Terpercaya</h2>
+              <p class="product__desc">Dapatkan vaksin resmi dari distributor berlisensi dengan jaminan cold chain terjaga. Tersedia berbagai jenis vaksin untuk anak, dewasa, dan kebutuhan khusus dengan pengiriman ke seluruh Jabodetabek dan kota besar.</p>
+              <div class="product__features">
+                <div class="product__feature">
+                  <div class="product__feature-icon product__feature-icon--vaksin">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                  </div>
+                  <div class="product__feature-text">
+                    <h4>Vaksin Resmi &amp; Berlisensi</h4>
+                    <p>Hanya dari distributor resmi berlisensi dengan sertifikasi BPOM dan Kemenkes.</p>
+                  </div>
+                </div>
+                <div class="product__feature">
+                  <div class="product__feature-icon product__feature-icon--vaksin">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
+                  </div>
+                  <div class="product__feature-text">
+                    <h4>Cold Chain Terjaga</h4>
+                    <p>Suhu terkontrol selama pengiriman untuk menjaga kualitas dan keamanan vaksin.</p>
+                  </div>
+                </div>
+                <div class="product__feature">
+                  <div class="product__feature-icon product__feature-icon--vaksin">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                  </div>
+                  <div class="product__feature-text">
+                    <h4>Jenis Vaksin Lengkap</h4>
+                    <p>Vaksin anak, dewasa, meningitis, HPV, influenza, dan kebutuhan khusus lainnya.</p>
+                  </div>
+                </div>
+                <div class="product__feature">
+                  <div class="product__feature-icon product__feature-icon--vaksin">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z"/></svg>
+                  </div>
+                  <div class="product__feature-text">
+                    <h4>Jangkauan Luas</h4>
+                    <p>Pengiriman tersedia untuk Jabodetabek dan kota besar di seluruh Indonesia.</p>
+                  </div>
+                </div>
+                <div class="product__feature">
+                  <div class="product__feature-icon product__feature-icon--vaksin">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  </div>
+                  <div class="product__feature-text">
+                    <h4>Terintegrasi Booking PrimaKu</h4>
+                    <p>Pasien dapat booking vaksin langsung dari aplikasi PrimaKu dengan 1.5 juta+ pengguna.</p>
+                  </div>
+                </div>
+                <div class="product__feature">
+                  <div class="product__feature-icon product__feature-icon--vaksin">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                  </div>
+                  <div class="product__feature-text">
+                    <h4>Harga Kompetitif &amp; Fleksibel</h4>
+                    <p>Pembayaran fleksibel dengan harga bersaing untuk membantu klinik berkembang.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="product__cta" id="pesan-vaksin">
+                <a href="#kontak" class="btn btn--accent btn--large">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  Ajukan Kebutuhan Vaksin
+                </a>
+              </div>
+              <div class="product__target">
+                <div class="product__target-title">Cocok untuk</div>
+                <div class="product__target-tags">
+                  <span class="product__target-tag">Klinik Vaksinasi</span>
+                  <span class="product__target-tag">Praktik Bidan</span>
+                  <span class="product__target-tag">Rumah Vaksinasi</span>
+                  <span class="product__target-tag">Klinik Pratama</span>
+                </div>
+              </div>
+            </div>
+            <div class="product__visual reveal">
+              <div class="product__visual-card product__visual-card--vaksin">
+                <div class="product__visual-header">
+                  <div class="product__visual-icon product__visual-icon--vaksin">
+                    <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                  </div>
+                  <span class="product__visual-title">Jenis Vaksin Tersedia</span>
+                </div>
+                <div class="product__visual-list">
+                  <div class="product__visual-item">
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    Vaksin Anak (Imunisasi Dasar)
+                  </div>
+                  <div class="product__visual-item">
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    Vaksin Dewasa
+                  </div>
+                  <div class="product__visual-item">
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    Vaksin Meningitis
+                  </div>
+                  <div class="product__visual-item">
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    Vaksin HPV
+                  </div>
+                  <div class="product__visual-item">
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    Vaksin Influenza
+                  </div>
+                  <div class="product__visual-item">
+                    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    Vaksin Keperluan Haji &amp; Umroh
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ecosystem -->
+    <section class="ecosystem section" id="ekosistem" aria-labelledby="ekosistem-title">
+      <div class="ecosystem__bg" aria-hidden="true">
+        <div class="ecosystem__bg-circle ecosystem__bg-circle--1"></div>
+        <div class="ecosystem__bg-circle ecosystem__bg-circle--2"></div>
+      </div>
+      <div class="container">
+        <div class="ecosystem__inner">
+          <div class="ecosystem__header reveal">
+            <h2 id="ekosistem-title">Terintegrasi dengan Ekosistem PrimaKu</h2>
+            <p>Bergabung dengan jaringan fasilitas kesehatan terbesar di Indonesia. Jangkau lebih banyak pasien dan kembangkan bisnis klinik Anda bersama ekosistem PrimaCare - PrimaKu.</p>
+          </div>
+          <div class="ecosystem__stats">
+            <div class="ecosystem__stat reveal">
+              <div class="ecosystem__stat-number">1.5M+</div>
+              <div class="ecosystem__stat-label">Pengguna Setia</div>
+            </div>
+            <div class="ecosystem__stat reveal">
+              <div class="ecosystem__stat-number">300+</div>
+              <div class="ecosystem__stat-label">Mitra Faskes</div>
+            </div>
+            <div class="ecosystem__stat reveal">
+              <div class="ecosystem__stat-number">50+</div>
+              <div class="ecosystem__stat-label">Kota di Indonesia</div>
+            </div>
+            <div class="ecosystem__stat reveal">
+              <div class="ecosystem__stat-number">#1</div>
+              <div class="ecosystem__stat-label">Aplikasi Tumbuh Kembang Anak</div>
+            </div>
+          </div>
+          <div class="ecosystem__brands reveal">
+            <div class="ecosystem__brands-title">Mitra Resmi dari</div>
+            <div class="ecosystem__brands-grid">
+              <div class="ecosystem__brand">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                Kemenkes RI
+              </div>
+              <div class="ecosystem__brand">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                SatuSehat
+              </div>
+              <div class="ecosystem__brand">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                BPOM
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section" id="ulasan" aria-labelledby="ulasan-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="ulasan-title">Ulasan dari Pengguna</h2>
+          <p>Apa kata mitra faskes tentang pengalaman mereka menggunakan ekosistem PrimaCare - PrimaKu.</p>
+        </div>
+        <div class="testimonials__grid">
+          <article class="testimonial reveal">
+            <p class="testimonial__quote">Sejak Sammarie bergabung ke PrimaKu, banyak sekali manfaat yang kami dapatkan. Dari pasien-pasien baru yang berdatangan melalui fitur booking vaksin hingga brand activation berupa IG live, Webinar, dan roadshow ke sekolah-sekolah untuk campaign vaksin yang akhirnya membantu meningkatkan brand awareness kami.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">N</div>
+              <div>
+                <div class="testimonial__name">dr. Nesha</div>
+                <div class="testimonial__role">Sammarie Clinic</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial reveal">
+            <p class="testimonial__quote">PrimaCare mudah digunakan, tampilan juga mudah dipahami. Sistem RME yang intuitif memudahkan dokter dan staff dalam mengelola rekam medis pasien sehari-hari.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">R</div>
+              <div>
+                <div class="testimonial__name">dr. Muhammad Rizki Kamil</div>
+                <div class="testimonial__role">Owner / Dokter Penanggung Jawab, Rumah Vaksinasi Gading Serpong</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial reveal">
+            <p class="testimonial__quote">Terimakasih PrimaKu sudah membantu klinik dalam memudahkan proses booking hingga pelaksanaan vaksinasi. Dashboardnya sangat praktis, tampilannya oke punya, mudah dan sangat memudahkan admin klinik.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">N</div>
+              <div>
+                <div class="testimonial__name">dr. Nurul</div>
+                <div class="testimonial__role">Owner / Dokter Penanggung Jawab, Medcare.hs</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial reveal">
+            <p class="testimonial__quote">Pengalaman saya selama 2 tahun sebagai dokter di klinik bermitra dengan PrimaKu sangat mengesankan. Banyak pasien dari jauh mengenal klinik kami melalui aplikasi PrimaKu. Pasien dewasa dan anak-anak mudah booking vaksin.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">N</div>
+              <div>
+                <div class="testimonial__name">dr. Navis</div>
+                <div class="testimonial__role">Owner, All About Care Semarang</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial reveal">
+            <p class="testimonial__quote">Mudah untuk digunakan, terkait kesulitan dan kendala selama penggunaan PrimaCare so far belum ada. Customer service responsif dan selalu siap membantu kapan pun dibutuhkan.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">S</div>
+              <div>
+                <div class="testimonial__name">Ibu Shally Tanjung Sari</div>
+                <div class="testimonial__role">Owner / Direktur, Klinik InMedical</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial reveal">
+            <p class="testimonial__quote">Pengalaman saya menggunakan PrimaKu sangat baik. User interface-nya mudah dipahami, pemesanan dan persetujuan vaksin simpel, serta banyak opsi pembayaran. Customer service fast respon dan selalu membantu.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">M</div>
+              <div>
+                <div class="testimonial__name">dr. Michael</div>
+                <div class="testimonial__role">Owner / Dokter Penanggung Jawab, Klinik Lamonte</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial reveal">
+            <p class="testimonial__quote">Tidak ada masalah, tampilannya bagus dan mudah digunakan. PrimaCare membantu klinik kami mengelola data pasien dengan lebih terstruktur dan efisien.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">S</div>
+              <div>
+                <div class="testimonial__name">Ibu Singgih</div>
+                <div class="testimonial__role">Owner, Klinik Pratama Esa</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial reveal">
+            <p class="testimonial__quote">Terimakasih PrimaKu sudah sangat membantu KHC dalam memudahkan proses booking vaksin sampai tindakan vaksinasi. Dashboardnya user friendly, mudah dipahami orang awam dan sangat memudahkan tim vaksin.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">S</div>
+              <div>
+                <div class="testimonial__name">dr. Salwa</div>
+                <div class="testimonial__role">Dokter Penanggung Jawab, Klinik Kalisari Healthcare</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial reveal">
+            <p class="testimonial__quote">Pelayanannya baik, sistemnya bagus dan mudah dipahami. Fiturnya oke. PrimaCare dan PrimaKu menjadi kombinasi sempurna untuk mengelola klinik dan menjangkau lebih banyak pasien.</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">F</div>
+              <div>
+                <div class="testimonial__name">dr. Fiona</div>
+                <div class="testimonial__role">Klinik Happy Baby</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial reveal">
+            <p class="testimonial__quote">Selama menggunakan dashboard PrimaKu, Alhamdulillah tidak ada kendala serius. Bila ada kendala langsung direspon oleh tim PrimaKu. Pembayaran selalu ontime dan ada reportnya. Sukses selalu PrimaKu!</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">I</div>
+              <div>
+                <div class="testimonial__name">dr. Irma</div>
+                <div class="testimonial__role">Owner / Dokter Penanggung Jawab, Rumah Vaksinasi Malang</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="faq-title">Pertanyaan yang Sering Diajukan</h2>
+          <p>Temukan jawaban untuk pertanyaan umum seputar PrimaCare RME dan Supply Vaksin.</p>
+        </div>
+        <div class="faq__list">
+          <div class="faq__item reveal">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq1">
+              <span>Apakah semua pasien klinik harus menggunakan aplikasi mobile PrimaKu untuk berinteraksi dengan klinik?</span>
+              <svg class="faq__question-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq1" class="faq__answer">
+              <p>Tidak. Pasien yang tidak menggunakan aplikasi PrimaKu tetap dapat dilayani secara normal melalui PrimaCare RME. Namun, pasien yang menggunakan PrimaKu akan mendapatkan pengalaman yang lebih baik seperti booking online, reminder vaksin, dan akses riwayat kesehatan.</p>
+            </div>
+          </div>
+          <div class="faq__item reveal">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq2">
+              <span>Jika saya tidak berlangganan lagi, bagaimana status data klinik saya?</span>
+              <svg class="faq__question-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq2" class="faq__answer">
+              <p>Data klinik Anda tetap aman dan dapat diakses. Kami menyediakan opsi export data untuk backup. Anda juga dapat berlangganan kembali kapan saja tanpa kehilangan data historis.</p>
+            </div>
+          </div>
+          <div class="faq__item reveal">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq3">
+              <span>Apakah bisa dibantu buatkan fitur atau kustomisasi tertentu?</span>
+              <svg class="faq__question-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq3" class="faq__answer">
+              <p>Ya, kami terbuka untuk diskusi mengenai kebutuhan kustomisasi fitur tertentu sesuai dengan kebutuhan operasional klinik Anda. Silakan hubungi tim kami untuk membahas lebih lanjut.</p>
+            </div>
+          </div>
+          <div class="faq__item reveal">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq4">
+              <span>Saya mau menggunakan PrimaCare untuk mengganti RME saat ini. Apakah data rekam medis klinik saya akan hilang bila pindah?</span>
+              <svg class="faq__question-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq4" class="faq__answer">
+              <p>Tidak. Tim PrimaCare akan membantu proses migrasi data dari RME Anda saat ini ke PrimaCare. Kami memastikan seluruh data pasien dan riwayat medis tetap terjaga dan dapat diakses setelah migrasi selesai.</p>
+            </div>
+          </div>
+          <div class="faq__item reveal">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq5">
+              <span>Bagaimana jaminan kualitas vaksin dari PrimaCare Supply Vaksin?</span>
+              <svg class="faq__question-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq5" class="faq__answer">
+              <p>Semua vaksin yang kami suplai berasal dari distributor resmi berlisensi BPOM dan Kemenkes. Kami menjaga cold chain selama pengiriman untuk memastikan kualitas dan keamanan vaksin tetap terjaga hingga sampai di tangan Anda.</p>
+            </div>
+          </div>
+          <div class="faq__item reveal">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq6">
+              <span>Area mana saja yang tercakup oleh layanan pengiriman vaksin PrimaCare?</span>
+              <svg class="faq__question-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq6" class="faq__answer">
+              <p>Saat ini layanan pengiriman vaksin tersedia untuk wilayah Jabodetabek dan kota-kota besar di Indonesia. Untuk area di luar cakupan tersebut, silakan hubungi tim kami untuk diskusi lebih lanjut mengenai kemungkinan pengiriman.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section section" id="kontak" aria-labelledby="cta-title">
+      <div class="cta-section__bg" aria-hidden="true">
+        <div class="cta-section__bg-circle cta-section__bg-circle--1"></div>
+        <div class="cta-section__bg-circle cta-section__bg-circle--2"></div>
+      </div>
+      <div class="container">
+        <div class="cta-section__inner reveal">
+          <h2 id="cta-title" class="cta-section__title">Siap Mengembangkan Klinik Anda?</h2>
+          <p class="cta-section__desc">Mulai gunakan PrimaCare RME gratis selama 3 bulan, atau ajukan kebutuhan vaksin untuk klinik Anda. Tim kami siap membantu.</p>
+          <div class="cta-section__buttons">
+            <a href="#demo-rme" class="btn btn--primary btn--large" id="demo-rme">
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Ajukan Demo RME
+            </a>
+            <a href="https://bit.ly/tanyaprimacare" target="_blank" rel="noopener noreferrer" class="btn btn--outline-white btn--large">
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Hubungi via WhatsApp
+            </a>
+          </div>
+          <div class="cta-section__contact">
+            <div class="cta-section__contact-item">
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+6285124402922">0851 2440 2922</a>
+            </div>
+            <div class="cta-section__contact-item">
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:hello@primacare.ai">hello@primacare.ai</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <span class="footer__logo-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </span>
+            PrimaCare
+          </div>
+          <p class="footer__desc">Aplikasi manajemen klinik dari PrimaKu yang memudahkan pengaturan data rekam medis hingga proses administratif dan suplai vaksin untuk fasilitas kesehatan Indonesia.</p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social" aria-label="Instagram PrimaCare">
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="footer__social" aria-label="LinkedIn PrimaCare">
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__heading">Menu</h3>
+          <ul class="footer__list">
+            <li><a href="#tentang" class="footer__link">Tentang</a></li>
+            <li><a href="#produk" class="footer__link">Produk</a></li>
+            <li><a href="#ulasan" class="footer__link">Ulasan</a></li>
+            <li><a href="#faq" class="footer__link">FAQ</a></li>
+            <li><a href="#kontak" class="footer__link">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Produk</h3>
+          <ul class="footer__list">
+            <li><a href="#produk-rme" class="footer__link">PrimaCare RME</a></li>
+            <li><a href="#produk-vaksin" class="footer__link">Supply Vaksin</a></li>
+            <li><a href="#ekosistem" class="footer__link">Ekosistem PrimaKu</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Hubungi Kami</h3>
+          <ul class="footer__list">
+            <li><a href="tel:+6285124402922" class="footer__link">0851 2440 2922</a></li>
+            <li><a href="mailto:hello@primacare.ai" class="footer__link">hello@primacare.ai</a></li>
+            <li><a href="https://bit.ly/tanyaprimacare" target="_blank" rel="noopener noreferrer" class="footer__link">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">Copyright &copy; 2024 PrimaCare | All Rights Reserved</p>
+        <div class="footer__partners">
+          <span class="footer__partner">
+            <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            Kemenkes RI
+          </span>
+          <span class="footer__partner">
+            <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            SatuSehat
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const menuClose = document.getElementById('menuClose');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = mobileMenu.querySelectorAll('.mobile-menu__link');
+
+    function openMenu() {
+      mobileMenu.classList.add('mobile-menu--open');
+      menuBtn.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+      menuClose.focus();
+    }
+    function closeMenu() {
+      mobileMenu.classList.remove('mobile-menu--open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+      menuBtn.focus();
+    }
+    menuBtn.addEventListener('click', openMenu);
+    menuClose.addEventListener('click', closeMenu);
+    mobileMenu.addEventListener('click', (e) => { if (e.target === mobileMenu) closeMenu(); });
+    mobileLinks.forEach(link => link.addEventListener('click', closeMenu));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && mobileMenu.classList.contains('mobile-menu--open')) closeMenu(); });
+
+    // Header scroll effect
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) header.classList.add('header--scrolled');
+      else header.classList.remove('header--scrolled');
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq__question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const isOpen = item.classList.contains('faq__item--open');
+        document.querySelectorAll('.faq__item').forEach(i => {
+          i.classList.remove('faq__item--open');
+          i.querySelector('.faq__question').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('faq__item--open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Scroll reveal
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('reveal--visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+  </script>
+</body>
+</html>
